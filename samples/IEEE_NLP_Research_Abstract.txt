@@ -1,0 +1,5 @@
+TITLE: Calibrated Linear Support Vector Machines for Automated Enterprise Document Routing
+Abstract: Organizations managing sensitive local documents require accurate, explainable text categorization without cloud latency. We evaluate sublinear word and bigram TF-IDF representations paired with Platt-calibrated LinearSVC across ten document categories.
+Experimental Evaluation: Five-fold stratified cross-validation and held-out test splits demonstrate low Brier calibration loss and sub-second CPU inference compared to deep neural baselines.
+Keywords: Natural Language Processing, TF-IDF, Support Vector Machines, Ablation Study.
+References: [1] Joachims (1998), [2] Platt (1999).

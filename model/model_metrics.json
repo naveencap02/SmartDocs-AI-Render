@@ -1,0 +1,272 @@
+{
+  "model_name": "TF-IDF + Platt-Calibrated Linear SVM (LinearSVC)",
+  "trained_at": "2026-12-19 07:42:57 UTC",
+  "sklearn_version": "1.9.1",
+  "is_calibrated": true,
+  "calibration_method": "CalibratedClassifierCV (sigmoid, cv=5)",
+  "confidence_threshold": 0.42,
+  "nltk_resources": {
+    "stopwords": true,
+    "wordnet": true,
+    "omw-1.4": true
+  },
+  "dataset": {
+    "path": "dataset/dataset.csv",
+    "initial_rows": 600,
+    "valid_unique_rows": 600,
+    "duplicates_removed": 0,
+    "train_samples": 480,
+    "test_samples": 120,
+    "test_size_ratio": 0.2,
+    "class_distribution": {
+      "Resume": 60,
+      "Invoice": 60,
+      "Medical": 60,
+      "Research": 60,
+      "Legal": 60,
+      "Certificate": 60,
+      "Bank Statement": 60,
+      "ID Proof": 60,
+      "Education": 60,
+      "Others": 60
+    },
+    "vocabulary_size": 4393,
+    "train_language_counts": {
+      "en": 480
+    },
+    "test_language_counts": {
+      "en": 120
+    },
+    "leakage_overlap_count": 0
+  },
+  "metrics": {
+    "accuracy": 1.0,
+    "precision_weighted": 1.0,
+    "recall_weighted": 1.0,
+    "f1_weighted": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "test_log_loss": 0.1202349103653872,
+    "cv_folds": 5,
+    "cv_f1_weighted_mean": 1.0,
+    "cv_f1_weighted_std": 0.0
+  },
+  "labels": [
+    "Resume",
+    "Invoice",
+    "Medical",
+    "Research",
+    "Legal",
+    "Certificate",
+    "Bank Statement",
+    "ID Proof",
+    "Education",
+    "Others"
+  ],
+  "confusion_matrix": [
+    [
+      12,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      12,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      12,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      12,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      12,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      12,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      12,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      12,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      12,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      12
+    ]
+  ],
+  "classification_report": {
+    "Resume": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Invoice": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Medical": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Research": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Legal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Certificate": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Bank Statement": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "ID Proof": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Education": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Others": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120.0
+    }
+  },
+  "classification_report_text": "                precision    recall  f1-score   support\n\n        Resume       1.00      1.00      1.00        12\n       Invoice       1.00      1.00      1.00        12\n       Medical       1.00      1.00      1.00        12\n      Research       1.00      1.00      1.00        12\n         Legal       1.00      1.00      1.00        12\n   Certificate       1.00      1.00      1.00        12\nBank Statement       1.00      1.00      1.00        12\n      ID Proof       1.00      1.00      1.00        12\n     Education       1.00      1.00      1.00        12\n        Others       1.00      1.00      1.00        12\n\n      accuracy                           1.00       120\n     macro avg       1.00      1.00      1.00       120\n  weighted avg       1.00      1.00      1.00       120\n",
+  "per_language_metrics": {
+    "en": {
+      "test_samples": 120,
+      "accuracy": 1.0,
+      "f1_weighted": 1.0
+    }
+  }
+}

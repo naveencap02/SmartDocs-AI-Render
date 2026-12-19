@@ -1,0 +1,8 @@
+STATE BANK OF INDIA - MONTHLY SAVINGS ACCOUNT STATEMENT
+Account Holder: Divya Menon | Account No: XXXX-XXXX-4821 | IFSC: SBIN0004120
+Statement Period: 01 November 2026 to 30 November 2026
+Opening Balance: 45,200.00 INR
+04 Nov | NEFT Salary Payroll Credit | Credit: 68,500.00 | Balance: 113,700.00
+12 Nov | UPI Merchant Auto-Debit | Debit: 2,450.00 | Balance: 111,250.00
+19 Nov | ATM Cash Withdrawal | Debit: 5,000.00 | Balance: 106,250.00
+Closing Available Balance: 106,250.00 INR

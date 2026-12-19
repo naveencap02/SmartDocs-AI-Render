@@ -1,0 +1,6 @@
+MUTUAL NON-DISCLOSURE AGREEMENT (NDA)
+This Agreement is executed on 10 May 2026 between Apex Systems Pvt Ltd (Disclosing Party) and Arjun Sundaram (Receiving Party) at Chennai.
+WHEREAS both parties wish to evaluate a confidential software partnership:
+1. Confidentiality Obligation: Receiving Party covenants to protect all proprietary source code, trade secrets, and financial records for a term of three (3) years.
+2. Remedies & Arbitration: Unauthorized disclosure entitles the aggrieved party to injunctive relief and indemnification. Any dispute shall be resolved via binding arbitration under governing law.
+IN WITNESS WHEREOF the parties have set their hands and seals.

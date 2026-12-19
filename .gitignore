@@ -1,0 +1,38 @@
+# Virtual environments & local runtimes
+.venv/
+venv/
+env/
+portable_python/
+build/
+dist/
+build_assets/
+*.spec
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets (never commit!)
+.env
+.streamlit/secrets.toml
+
+# Runtime generated user files (keep empty folder structure via .gitkeep)
+uploads/*
+!uploads/.gitkeep
+Classified_Documents/*/*
+!Classified_Documents/*/.gitkeep
+results/classification_results.csv
+results/upload_history.csv
+results/server.log
+results/server.pid
+
+# Downloaded during Render build via `python train.py`
+nltk_data/
